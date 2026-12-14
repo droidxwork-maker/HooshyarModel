@@ -1,0 +1,12 @@
+{
+  "configuration_format_version": 1,
+  "synthesized_library_classes": [],
+  "synthesized_library_methods": [],
+  "retarget_library_methods": [],
+  "custom_conversion": [],
+  "required_compilation_api_level": 1,
+  "synthesized_library_fields": [],
+  "retarget_library_fields": [],
+  "backport_library_methods": [],
+  "note": "Auto-generated placeholder — real config should be extracted from JAR"
+}
