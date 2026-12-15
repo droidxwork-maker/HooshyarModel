@@ -18,7 +18,7 @@ import com.example.ai.providers.AudioGenerationResult
 import com.example.ai.providers.ImageServiceType
 import com.example.ai.providers.ProviderRepository
 import com.example.appagent.AppAgentProjectManager
-import com.example.appagent.build.BuildForegroundState
+import com.example.appagent.BuildForegroundState
 import com.example.appagent.model.AppProjectSummary
 import com.example.appagent.model.BuildVariant
 import com.example.appagent.model.JavaVersion

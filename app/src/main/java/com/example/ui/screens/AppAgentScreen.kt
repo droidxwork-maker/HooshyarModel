@@ -113,7 +113,7 @@ import androidx.compose.ui.unit.dp
 import com.example.ai.models.AgentErrorMapper
 import com.example.ai.models.FriendlyAgentError
 import com.example.ai.models.ProviderType
-import com.example.appagent.build.BuildForegroundState
+import com.example.appagent.BuildForegroundState
 import com.example.appagent.model.AppProjectSummary
 import com.example.appagent.model.BuildPhase
 import com.example.appagent.model.BuildVariant

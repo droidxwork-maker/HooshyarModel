@@ -1,4 +1,4 @@
-package com.example.appagent.build
+package com.example.appagent
 
 import android.content.Context
 import com.example.appagent.logger.AppAgentLogger
